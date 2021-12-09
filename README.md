@@ -1,22 +1,21 @@
 ### Deadline:
-This work should be completed before the exercise on **Friday 22nd January**.
+This work should be completed before the exercise on **Friday 21st January**.
 
 ### Instructions
 For instructions on how to do and submit the assignment, please see the
-[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-20/course-instructions#assignments).
+[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-21/course-instructions#assignments).
 
 ### Preparation
 You must read and answer the questions in the OLI material:
 
-- Read [Module 4: Correctness](https://kth.oli.cmu.edu/jcourse/webui/syllabus/module.do?context=d6b30f27ac1f0888043b83b2275e963e) note: OLI material is underdevelopment this module will appear in Jan 2021
-  - If you have not done so, goto https://kth.oli.cmu.edu/, signup and register for the course key `dd1338-ht20`
+- Read [Module 4: Correctness](https://kth.oli.cmu.edu/jcourse/webui/syllabus/module.do?context=4664ba65ac1f0888266ca7c90b3ac38b)
+  - If you have not done so, goto https://kth.oli.cmu.edu/, signup and register for the course key `dd1338-ht21`
 
 You may also want to read the former course text:
 
 * [Loop Invariants Explained](https://yourbasic.org/algorithms/loop-invariants-explained/)
 * [Induction and Recursive Functions](https://yourbasic.org/algorithms/induction-recursive-functions/)
 * [Time Complexity for Recursive Functions](https://yourbasic.org/algorithms/time-complexity-recursive-functions/)
-
 
 Please commit any Java code developed to the [`src`](src) folder and any
 written answers to the [`docs`](docs) folder.
@@ -154,7 +153,7 @@ double expIterative(double x, int n) {
 ```java
 double expRecursive(double x, int n) {
     if (n <= 4) {
-        return expIterativ(x, n);
+        return expIterative(x, n);
     }
 
     return expRecursive(x, n/2) *
