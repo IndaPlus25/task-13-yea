@@ -2,19 +2,17 @@
 First assignment of the year! We shall not beat around the bush, trying to establish correctness can be challenging. However, the aim here is to illustrate how math and programming skills can work together to tell us something that will always be true for our algorithms. Being able to translate between code and math representations is vital and really all we are doing is saying the same thing in different notations.
 
 ### 💀 Deadline
-This work should be completed before the exercise on **Friday 20th January**.
+This work should be completed before the exercise on **Friday 19th January** (early groups) or **Monday 22nd January** (later groups).
 
 ### 👩‍🏫 Instructions
 For instructions on how to do and submit the assignment, please see the
-[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-22/course-instructions#assignments).
+[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-23/course-instructions#assignments).
 
 ### 📝 Preparation
-- Read and answer questions in [Module 4: Correctness](https://kth.oli.cmu.edu/jcourse/webui/syllabus/module.do?context=8af631a2ac1f088800d722e1626c37e0)
-  - If you have not done so, goto https://kth.oli.cmu.edu/, signup and register for the course key `dd1338-ht22`
-- You may also want to read the former course text:
-  - [Loop Invariants Explained](https://yourbasic.org/algorithms/loop-invariants-explained/)
-  - [Induction and Recursive Functions](https://yourbasic.org/algorithms/induction-recursive-functions/)
-  - [Time Complexity for Recursive Functions](https://yourbasic.org/algorithms/time-complexity-recursive-functions/)
+- Read and answer all questions in Module 4: [Correctness](https://qbl.sys.kth.se/sections/dd1338_ht23_algoritmer_och_dat/container/correctness)
+- You can access the OLI material both:
+  - via Canvas (see the [OLI Torus SE](https://canvas.kth.se/courses/42831/external_tools/4248) link in the left menu)
+  - or directly at this [webpage](https://qbl.sys.kth.se/sections/dd1338_ht23_algoritmer_och_dat/container/correctness)
 
 ### ✅ Learning Goals
 * Understand basic aspects of inheritance in Java
@@ -26,8 +24,8 @@ For instructions on how to do and submit the assignment, please see the
 ### 🚨 Troubleshooting Guide
 If you have any questions or problems, follow this procedure: <br/>
 
-1. Look at this week's [posted issues](https://gits-15.sys.kth.se/inda-22/help/issues). Are other students asking about your problem?
-2. If not, post a question yourself by creating a [New Issue](https://gits-15.sys.kth.se/inda-22/help/issues/new). Add a descriptive title, beginning with "Task *x*: *summary of problem here*"
+1. Look at this week's [posted issues](https://gits-15.sys.kth.se/inda-23/help/issues). Are other students asking about your problem?
+2. If not, post a question yourself by creating a [New Issue](https://gits-15.sys.kth.se/inda-23/help/issues/new). Add a descriptive title, beginning with "Task *x*: *summary of problem here*"
 3. Ask a TA in person during the [weekly lab](https://queue.csc.kth.se/Queue/INDA). Check your schedule to see when the next lab is.
 
 We encourage you to discuss with your course friends, but **do not share answers**! Similarily, use of AI services  🤖 are great to *help explain things*, but please **do not submit AI-generated solutions** - you must be both responsible for your own solutions and be able to explain them under examination.
