@@ -2,17 +2,15 @@
 First assignment of the year! We shall not beat around the bush, trying to establish correctness can be challenging. However, the aim here is to illustrate how math and programming skills can work together to tell us something that will always be true for our algorithms. Being able to translate between code and math representations is vital and really all we are doing is saying the same thing in different notations.
 
 ### 💀 Deadline
-This work should be completed before the exercise on **Friday 19th January** (early groups) or **Monday 22nd January** (later groups).
+This work should be completed before the exercise on **Friday 17th January**.
 
 ### 👩‍🏫 Instructions
 For instructions on how to do and submit the assignment, please see the
-[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-23/course-instructions#assignments).
+[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-24/course-instructions#assignments).
 
 ### 📝 Preparation
-- Read and answer all questions in Module 4: [Correctness](https://qbl.sys.kth.se/sections/dd1338_ht23_algoritmer_och_dat/container/correctness)
-- You can access the OLI material both:
-  - via Canvas (see the [OLI Torus SE](https://canvas.kth.se/courses/42831/external_tools/4248) link in the left menu)
-  - or directly at this [webpage](https://qbl.sys.kth.se/sections/dd1338_ht23_algoritmer_och_dat/container/correctness)
+- Review the lecture slides on [complexity](https://docs.google.com/presentation/d/1VkcuzLO4stdjfuhZwjtl8WZDVyhLd2BTI-xiOfe0xVQ/edit#slide=id.p) and [inheritance](https://docs.google.com/presentation/d/1kabFbO0k7AL_G7T_7_Y6toAVb82xI1xpD1tnCFMrDes/edit#slide=id.p).
+- Read and answer all questions in [Module 4: Correctness](https://qbl.sys.kth.se/sections/dd1338_ht24_algorithms_and_dat/lesson/hyn0i_correctness_xggaz)
 
 ### ✅ Learning Goals
 * Understand basic aspects of inheritance in Java
@@ -24,8 +22,8 @@ For instructions on how to do and submit the assignment, please see the
 ### 🚨 Troubleshooting Guide
 If you have any questions or problems, follow this procedure: <br/>
 
-1. Look at this week's [posted issues](https://gits-15.sys.kth.se/inda-23/help/issues). Are other students asking about your problem?
-2. If not, post a question yourself by creating a [New Issue](https://gits-15.sys.kth.se/inda-23/help/issues/new). Add a descriptive title, beginning with "Task *x*: *summary of problem here*"
+1. Look at this week's [posted issues](https://gits-15.sys.kth.se/inda-24/help/issues). Are other students asking about your problem?
+2. If not, post a question yourself by creating a [New Issue](https://gits-15.sys.kth.se/inda-24/help/issues/new). Add a descriptive title, beginning with "Task *x*: *summary of problem here*"
 3. Ask a TA in person during the [weekly lab](https://queue.csc.kth.se/Queue/INDA). Check your schedule to see when the next lab is.
 
 We encourage you to discuss with your course friends, but **do not share answers**! Similarily, use of AI services  🤖 are great to *help explain things*, but please **do not submit AI-generated solutions** - you must be both responsible for your own solutions and be able to explain them under examination.
