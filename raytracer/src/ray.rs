@@ -1,5 +1,5 @@
 use crate::vector::Vector3;
-
+#[derive(Debug)]
 pub struct Ray {
     pub point: Vector3,
     pub direction: Vector3,

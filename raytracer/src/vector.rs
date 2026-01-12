@@ -1,4 +1,4 @@
-#[derive(Copy, Clone)]
+#[derive(Copy, Clone, Debug)]
 pub struct Vector3 {
     pub x: f64,
     pub y: f64,
@@ -29,10 +29,6 @@ impl Vector3 {
             y: self.z*vec2.x - self.x*vec2.z,
             z: self.x*vec2.y - self.y*vec2.x,
         }
-    }
-
-    pub fn distance(vec1: &Vector3, vec2: &Vector3) -> f64 {
-        (*vec1-*vec2).length()
     }
 }
 
@@ -103,28 +99,6 @@ impl std::ops::DivAssign<f64> for Vector3 {
     }
 }
 
-impl std::ops::Div<f32> for Vector3 {
-    type Output = Self;
-    
-    fn div(self, number: f32) -> Self::Output {
-        Self {
-            x: self.x / number as f64,
-            y: self.y / number as f64,
-            z: self.z / number as f64,
-        }
-    }
-}
-
-impl std::ops::DivAssign<f32> for Vector3 {
-    fn div_assign(&mut self, number: f32){
-        *self = Self {
-            x: self.x / number as f64,
-            y: self.y / number as f64,
-            z: self.z / number as f64,
-        };
-    }
-}
-
 impl std::ops::Mul<f64> for Vector3 {
     type Output = Self;
     
@@ -147,24 +121,24 @@ impl std::ops::MulAssign<f64> for Vector3 {
     }
 }
 
-impl std::ops::Mul<f32> for Vector3 {
+impl std::ops::Mul for Vector3 {
     type Output = Self;
     
-    fn mul(self, number: f32) -> Self::Output {
+    fn mul(self, v: Vector3) -> Self::Output {
         Self {
-            x: self.x * number as f64,
-            y: self.y * number as f64,
-            z: self.z * number as f64,
+            x: self.x * v.x,
+            y: self.y * v.y,
+            z: self.z * v.z,
         }
     }
 }
 
-impl std::ops::MulAssign<f32> for Vector3 {
-    fn mul_assign(&mut self, number: f32){
+impl std::ops::MulAssign for Vector3 {
+    fn mul_assign(&mut self, v: Vector3){
         *self = Self {
-            x: self.x * number as f64,
-            y: self.y * number as f64,
-            z: self.z * number as f64,
+            x: self.x * v.x,
+            y: self.y * v.y,
+            z: self.z * v.z,
         };
     }
 }
